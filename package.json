@@ -1,0 +1,38 @@
+{
+  "name": "minecraft-circle-algorithm",
+  "version": "1.0.0",
+  "description": "Pixel-perfect circle generation using the Bresenham midpoint algorithm, optimized for Minecraft and block-based games.",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "example": "node examples/basic.js",
+    "example:commands": "node examples/minecraft-commands.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "minecraft",
+    "circle",
+    "generator",
+    "pixel-art",
+    "bresenham",
+    "midpoint-algorithm",
+    "pixel-circle",
+    "block-game",
+    "minecraft-tools",
+    "circle-generator",
+    "voxel"
+  ],
+  "author": "FL168",
+  "license": "MIT",
+  "homepage": "https://minecraft-circlegenerator.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FL168/minecraft-circle-algorithm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FL168/minecraft-circle-algorithm/issues"
+  }
+}
